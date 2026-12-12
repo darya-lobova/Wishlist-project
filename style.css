@@ -77,27 +77,3 @@ body{
   background-color:#D4A373; 
   color: #1B4332;
 }
-
-@media (max-width: 600px) {
-  .header {
-    padding: 16px 0;
-  }
-
-  .header h2 {
-    font-size: 20px; 
-  }
-
-  .wishlist-grid {
-    margin-top: 24px;
-    gap: 16px;
-  }
-
-  .card-img {
-    height: 180px; 
-  }
-
-  .card-btn {
-    width: 100%; 
-    padding: 12px;
-  }
-}
